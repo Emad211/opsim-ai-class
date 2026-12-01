@@ -1,1 +1,688 @@
-{ "sampleOrder": [], "docs": [] }
+{
+ "sampleOrder": [
+  "166075",
+  "176042",
+  "170125",
+  "203198",
+  "163594",
+  "163971",
+  "164182",
+  "167940",
+  "175054",
+  "175171",
+  "176170",
+  "177992",
+  "182976",
+  "700636",
+  "171504",
+  "180731",
+  "181103",
+  "193217",
+  "194227",
+  "194746",
+  "196316",
+  "202670",
+  "203953",
+  "204312",
+  "205580",
+  "209059",
+  "210232",
+  "211302",
+  "217031",
+  "217510",
+  "217660",
+  "220623",
+  "223111",
+  "224343",
+  "224530",
+  "226634",
+  "226681",
+  "4029",
+  "4114"
+ ],
+ "docs": [
+  {
+   "id": "163594",
+   "expected": {
+    "license_no": "23484",
+    "license_date": "1389/07/04",
+    "mine_name": "سنگ آهن خضر آباد",
+    "province": "یزد",
+    "holder_name": "مجتمع معدنی کاونده سپاهان",
+    "mobile": [
+     "09133514637",
+     "09132514627"
+    ],
+    "landline": "03535252270",
+    "mineral": "مگنتیت",
+    "annual_extraction": 200000,
+    "avg_grade": 32.7
+   }
+  },
+  {
+   "id": "163971",
+   "expected": {
+    "license_no": "11118",
+    "license_date": "1390/03/22",
+    "mine_name": "سنگ آهن ندوشن ۲",
+    "province": "یزد",
+    "holder_name": "معدنکاران خاک سرخ ندوشن",
+    "mobile": "09133533260",
+    "landline": "03538284877",
+    "mineral": "مگنتیت",
+    "annual_extraction": 155000,
+    "avg_grade": 35.24
+   }
+  },
+  {
+   "id": "164182",
+   "expected": {
+    "license_no": "24313",
+    "license_date": "1387/07/08",
+    "mine_name": "سنگ آهن سه چاهون",
+    "province": "یزد",
+    "holder_name": "شرکت / سازمان سنگ آهن مرکزی ایران",
+    "mobile": "09134526967",
+    "landline": "03531454444",
+    "mineral": "مگنتیت",
+    "annual_extraction": 3000000,
+    "avg_grade": 36.26
+   }
+  },
+  {
+   "id": "166075",
+   "expected": {
+    "license_no": "2452",
+    "license_date": "1394/01/24",
+    "mine_name": "خاک صنعتی کلوت اردکان",
+    "province": "یزد",
+    "holder_name": "افتخار کویر یزد",
+    "mobile": "09126888249",
+    "landline": "03535217790",
+    "mineral": "مگنتیت",
+    "annual_extraction": 20000,
+    "avg_grade": 58.5
+   }
+  },
+  {
+   "id": "167940",
+   "expected": {
+    "license_no": "25420",
+    "license_date": "1399/05/07",
+    "mine_name": "سنگ آهن تنگ بژدانه ابرکوه",
+    "province": "یزد",
+    "holder_name": "آقای حمید اکرمی ابرقوئی",
+    "mobile": "09133590891",
+    "landline": "03532823976",
+    "mineral": "مگنتیت",
+    "annual_extraction": 10000,
+    "avg_grade": 34.38
+   }
+  },
+  {
+   "id": "170125",
+   "expected": {
+    "license_no": "12640",
+    "license_date": "1397/05/18",
+    "mine_name": "سنگ آهن کوه اسبی",
+    "province": "خراسان جنوبی",
+    "holder_name": "گروه صنعتی پاپک پارسیان",
+    "mobile": "09382137065",
+    "landline": "02188322720",
+    "mineral": "مگنتیت",
+    "annual_extraction": 9300,
+    "avg_grade": 50
+   }
+  },
+  {
+   "id": "171504",
+   "expected": {
+    "license_no": "9303",
+    "license_date": "1394/04/22",
+    "mine_name": "کلشانه",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای غلامرضا صاحبی",
+    "mobile": "09158678630",
+    "landline": [
+     "02122784237",
+     "02122784337"
+    ],
+    "mineral": "مگنتیت",
+    "annual_extraction": 8300,
+    "avg_grade": 50.55
+   }
+  },
+  {
+   "id": "175054",
+   "expected": {
+    "license_no": "16094",
+    "license_date": "1398/03/20",
+    "mine_name": "سنگ آهن گلمنده",
+    "province": "یزد",
+    "holder_name": "شرکت / سازمان تهیه و تولید مواد معدنی ایران",
+    "mobile": "09961434264",
+    "landline": "02188912593",
+    "mineral": "مگنتیت",
+    "annual_extraction": 954795,
+    "avg_grade": 35.56
+   }
+  },
+  {
+   "id": "175171",
+   "expected": {
+    "license_no": "35712",
+    "license_date": "1393/07/28",
+    "mine_name": "سنگ آهن پدیده",
+    "province": "یزد",
+    "holder_name": "آقای سیدمرتضی حسینی فیروزآبادی",
+    "mobile": "09130737460",
+    "landline": "03536250358",
+    "mineral": "مگنتیت",
+    "annual_extraction": 5000,
+    "avg_grade": 44
+   }
+  },
+  {
+   "id": "176042",
+   "expected": {
+    "license_no": "24150",
+    "license_date": "1401/04/28",
+    "mine_name": "سنگ آهن رزاق بافق",
+    "province": "یزد",
+    "holder_name": "آقای مجید حیدریان",
+    "mobile": [
+     "09132912753",
+     "09132912752"
+    ],
+    "landline": [
+     "03536240614",
+     "03526240614"
+    ],
+    "mineral": "مگنتیت",
+    "annual_extraction": 13000,
+    "avg_grade": 37.48
+   }
+  },
+  {
+   "id": "176170",
+   "expected": {
+    "license_no": "22768",
+    "license_date": "1392/05/01",
+    "mine_name": "سنگ آهن خیبر",
+    "province": "یزد",
+    "holder_name": "آقای سید محمدرضا دهقان دهنوی",
+    "mobile": "09121130333",
+    "landline": [
+     "03538266026",
+     "03528266026"
+    ],
+    "mineral": "مگنتیت",
+    "annual_extraction": 27000,
+    "avg_grade": 43.03
+   }
+  },
+  {
+   "id": "177992",
+   "expected": {
+    "license_no": "15047",
+    "license_date": "1387/04/25",
+    "mine_name": "سنگ آهن چاه گز",
+    "province": "یزد",
+    "holder_name": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
+    "mobile": "09126904369",
+    "landline": "088327344",
+    "mineral": "مگنتیت",
+    "annual_extraction": 3000000,
+    "avg_grade": 57
+   }
+  },
+  {
+   "id": "180731",
+   "expected": {
+    "license_no": "64905",
+    "license_date": "1398/12/21",
+    "mine_name": "آهن بختو",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای جلیل یوسفی نسب",
+    "mobile": "09151631302",
+    "landline": "05632403418",
+    "mineral": "مگنتیت",
+    "annual_extraction": 10000,
+    "avg_grade": 2.8
+   }
+  },
+  {
+   "id": "181103",
+   "expected": {
+    "license_no": "55889",
+    "license_date": "1392/05/09",
+    "mine_name": "آهن هیزو",
+    "province": "خراسان جنوبی",
+    "holder_name": "صنایع ومعادن پیراکان",
+    "mobile": "09119640038",
+    "landline": "01732330284",
+    "mineral": "مگنتیت",
+    "annual_extraction": 150000,
+    "avg_grade": 49.5
+   }
+  },
+  {
+   "id": "182976",
+   "expected": {
+    "license_no": "36727",
+    "license_date": "1400/06/14",
+    "mine_name": "سنگ آهن حوض ولی توت",
+    "province": "یزد",
+    "holder_name": "شرکت / سازمان زرین معدن چاف",
+    "mobile": "09121132628",
+    "landline": "02122665980",
+    "mineral": "مگنتیت",
+    "annual_extraction": 3200000,
+    "avg_grade": 30
+   }
+  },
+  {
+   "id": "193217",
+   "expected": {
+    "license_no": "4397",
+    "license_date": "1396/03/08",
+    "mine_name": "مزار انجیری",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای سید مهدی موسویان",
+    "mobile": "09151639003",
+    "landline": "05632421556",
+    "mineral": "هماتیت",
+    "annual_extraction": 6800,
+    "avg_grade": 43.76
+   }
+  },
+  {
+   "id": "194227",
+   "expected": {
+    "license_no": "12650",
+    "license_date": "1397/05/20",
+    "mine_name": "سنگ آهن دیهوک",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای یونس آزاد",
+    "mobile": "09135127210",
+    "landline": "05632835108",
+    "mineral": "هماتیت",
+    "annual_extraction": 7400,
+    "avg_grade": 50.3
+   }
+  },
+  {
+   "id": "194746",
+   "expected": {
+    "license_no": "17410",
+    "license_date": "1398/04/16",
+    "mine_name": "نیکو",
+    "province": "خراسان جنوبی",
+    "holder_name": "خانم ساره تقی آبادی",
+    "mobile": [
+     "09155215943",
+     "09155315943"
+    ],
+    "landline": "05138672752",
+    "mineral": "هماتیت",
+    "annual_extraction": 5000,
+    "avg_grade": 31.4
+   }
+  },
+  {
+   "id": "196316",
+   "expected": {
+    "license_no": "13115936",
+    "license_date": "1395/03/22",
+    "mine_name": "آهن کلاته ناصر",
+    "province": "خراسان جنوبی",
+    "holder_name": "مجتمع معدنی آهنگران زیرکوه لوت",
+    "mobile": "09153137629",
+    "landline": "05138688912",
+    "mineral": "مگنتیت",
+    "annual_extraction": 100000,
+    "avg_grade": 34
+   }
+  },
+  {
+   "id": "202670",
+   "expected": {
+    "license_no": "32754",
+    "license_date": "1400/07/21",
+    "mine_name": "آهن چهارفرسخ",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای محمد زحمت کش",
+    "mobile": [
+     "09015599423",
+     "09015599433",
+     "09015599432"
+    ],
+    "landline": "05138903878",
+    "mineral": "هماتیت",
+    "annual_extraction": 40000,
+    "avg_grade": 44.5
+   }
+  },
+  {
+   "id": "203198",
+   "expected": {
+    "license_no": "38049",
+    "license_date": "1399/08/01",
+    "mine_name": "آهن ذوالفقار",
+    "province": "خراسان جنوبی",
+    "holder_name": "معدن سنگ آهن تپه طاق",
+    "mobile": [
+     "09121104813",
+     "09131104813",
+     "09121104812"
+    ],
+    "landline": [
+     "05632853775",
+     "05632852775"
+    ],
+    "mineral": "مگنتیت",
+    "annual_extraction": 5210,
+    "avg_grade": [
+     43.5,
+     42.5
+    ]
+   }
+  },
+  {
+   "id": "203953",
+   "expected": {
+    "license_no": "47087",
+    "license_date": "1400/10/08",
+    "mine_name": "رانشک",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان خدمات اکتشافی کشور",
+    "mobile": "09122445718",
+    "landline": "02188796867",
+    "mineral": "مگنتیت",
+    "annual_extraction": 12800,
+    "avg_grade": 8
+   }
+  },
+  {
+   "id": "204312",
+   "expected": {
+    "license_no": "61701",
+    "license_date": "1399/12/09",
+    "mine_name": "بیشه",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان تهیه و تولید مواد معدنی ایران",
+    "mobile": "09112815587",
+    "landline": "02188912593",
+    "mineral": "مگنتیت",
+    "annual_extraction": 100000,
+    "avg_grade": 43
+   }
+  },
+  {
+   "id": "205580",
+   "expected": {
+    "license_no": "5645",
+    "license_date": "1400/02/09",
+    "mine_name": "مگنتیت پلاسر گیشه",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان سنگ آهن سدید",
+    "mobile": [
+     "09132293325",
+     "09123293235"
+    ],
+    "landline": "02188856384",
+    "mineral": "مگنتیت",
+    "annual_extraction": 9100,
+    "avg_grade": [
+     4.3,
+     4.4
+    ]
+   }
+  },
+  {
+   "id": "209059",
+   "expected": {
+    "license_no": "51340",
+    "license_date": "1392/04/02",
+    "mine_name": "مرمرکوه",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای ایمان سفیدچیان",
+    "mobile": "09905332251",
+    "landline": "05138845527",
+    "mineral": "مگنتیت",
+    "annual_extraction": 8700,
+    "avg_grade": 56
+   }
+  },
+  {
+   "id": "210232",
+   "expected": {
+    "license_no": "76815",
+    "license_date": "1392/11/28",
+    "mine_name": "پارس",
+    "province": "خراسان جنوبی",
+    "holder_name": "تهیه و تولید مواد معدنی پاسارگاد نشان پارس",
+    "mobile": "09133438127",
+    "landline": "03432434754",
+    "mineral": "مگنتیت",
+    "annual_extraction": 23000,
+    "avg_grade": 45
+   }
+  },
+  {
+   "id": "211302",
+   "expected": {
+    "license_no": "7177",
+    "license_date": "1397/03/29",
+    "mine_name": "آهن زبرکوه",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان سرمایه گذاری و توسعه معادن شرق",
+    "mobile": "09301494782",
+    "landline": "05138409595",
+    "mineral": "مگنتیت",
+    "annual_extraction": 10000,
+    "avg_grade": 53
+   }
+  },
+  {
+   "id": "217031",
+   "expected": {
+    "license_no": "18951",
+    "license_date": "1396/08/17",
+    "mine_name": "کوه آهن",
+    "province": "خراسان جنوبی",
+    "holder_name": "کانساران امیدشرق",
+    "mobile": [
+     "09329391012",
+     "09229391012"
+    ],
+    "landline": "05625223147",
+    "mineral": "هماتیت",
+    "annual_extraction": 40000,
+    "avg_grade": 40
+   }
+  },
+  {
+   "id": "217510",
+   "expected": {
+    "license_no": "28296",
+    "license_date": "1395/11/27",
+    "mine_name": "گزو",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان تامین کانی ایرانیان",
+    "mobile": "09141015471",
+    "landline": "02144292580",
+    "mineral": "مگنتیت",
+    "annual_extraction": 7000,
+    "avg_grade": [
+     46,
+     40
+    ]
+   }
+  },
+  {
+   "id": "217660",
+   "expected": {
+    "license_no": "9099",
+    "license_date": "1400/02/29",
+    "mine_name": "مگنتیت پلاسری آدینه",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان سنگ آهن صبا",
+    "mobile": [
+     "09132293325",
+     "09123293225"
+    ],
+    "landline": "02188856384",
+    "mineral": "مگنتیت",
+    "annual_extraction": 9500,
+    "avg_grade": 4
+   }
+  },
+  {
+   "id": "220623",
+   "expected": {
+    "license_no": "5516",
+    "license_date": "1399/02/13",
+    "mine_name": "آهن لاخ شاهانی",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای کرامت الله برزگر",
+    "mobile": "09194041568",
+    "landline": "05632421569",
+    "mineral": "مگنتیت",
+    "annual_extraction": 100000,
+    "avg_grade": 60
+   }
+  },
+  {
+   "id": "223111",
+   "expected": {
+    "license_no": "2699",
+    "license_date": "1399/01/27",
+    "mine_name": "هماتیت زین آباد",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان معدنی درکاو",
+    "mobile": "09159253259",
+    "landline": "05137665497",
+    "mineral": "هماتیت",
+    "annual_extraction": 10000,
+    "avg_grade": 45
+   }
+  },
+  {
+   "id": "224343",
+   "expected": {
+    "license_no": "16090",
+    "license_date": "1400/04/10",
+    "mine_name": "سنگ آهن روناک",
+    "province": "خراسان جنوبی",
+    "holder_name": "آرین معادن روناک",
+    "mobile": [
+     "09129613926",
+     "09139613926"
+    ],
+    "landline": "03136288386",
+    "mineral": "مگنتیت",
+    "annual_extraction": 70000,
+    "avg_grade": 11
+   }
+  },
+  {
+   "id": "224530",
+   "expected": {
+    "license_no": "13116565",
+    "license_date": "1395/03/29",
+    "mine_name": "سنگ آهن نرم",
+    "province": "خراسان جنوبی",
+    "holder_name": "فلز تدارک فولاد مبارکه اصفهان",
+    "mobile": [
+     "09120399240",
+     "09130399340",
+     "09130399240",
+     "09120399340"
+    ],
+    "landline": "03136257846",
+    "mineral": "مگنتیت",
+    "annual_extraction": 20000,
+    "avg_grade": 27
+   }
+  },
+  {
+   "id": "226634",
+   "expected": {
+    "license_no": "11077",
+    "license_date": "1400/03/11",
+    "mine_name": "آهن سریالا",
+    "province": "خراسان جنوبی",
+    "holder_name": "نگین بوستان شرق",
+    "mobile": "09155885576",
+    "landline": [
+     "05138921239",
+     "05138921229"
+    ],
+    "mineral": "هماتیت",
+    "annual_extraction": 8000,
+    "avg_grade": 60
+   }
+  },
+  {
+   "id": "226681",
+   "expected": {
+    "license_no": "4307",
+    "license_date": "1397/02/27",
+    "mine_name": "آهن حنار",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت / سازمان تهیه و تولید مواد معدنی ایران",
+    "mobile": "09124053957",
+    "landline": "02188912593",
+    "mineral": "مگنتیت",
+    "annual_extraction": 100000,
+    "avg_grade": 59.37
+   }
+  },
+  {
+   "id": "4029",
+   "expected": {
+    "license_no": "14517",
+    "license_date": "1396/06/29",
+    "mine_name": "شارم",
+    "province": "خراسان جنوبی",
+    "holder_name": "شرکت راهبر فرآیند آریا",
+    "mobile": "09113237769",
+    "landline": "088540344",
+    "mineral": "مگنتیت",
+    "annual_extraction": 5000,
+    "avg_grade": 48.68
+   }
+  },
+  {
+   "id": "4114",
+   "expected": {
+    "license_no": "153",
+    "license_date": "1396/01/16",
+    "mine_name": "معدن هماتیت گرند",
+    "province": "خراسان جنوبی",
+    "holder_name": "آقای سیدمهدی سلیمانی",
+    "mobile": "09125133527",
+    "landline": "02122587778",
+    "mineral": "هماتیت",
+    "annual_extraction": 11500,
+    "avg_grade": 51.85
+   }
+  },
+  {
+   "id": "700636",
+   "expected": {
+    "license_no": "9752143",
+    "license_date": "1397/10/17",
+    "mine_name": "آهن رضوان",
+    "province": "کرمان",
+    "holder_name": "شرکت/سازمان فرا کیفیت‌گرا رفسنجان",
+    "mobile": "09131917884",
+    "landline": "03434266950",
+    "mineral": "مگنتیت",
+    "annual_extraction": 23610,
+    "avg_grade": 45
+   }
+  }
+ ]
+}
