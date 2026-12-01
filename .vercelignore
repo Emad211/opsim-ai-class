@@ -1,0 +1,7 @@
+.env*
+.pglite
+node_modules
+.next
+.pglite*
+.next*
+tsconfig.tsbuildinfo

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  /* OPSIM brand: crimson logo red on charcoal */
+  --background: #141313;
+  --surface: #1d1b1b;
+  --surface-2: #272424;
+  --border: #383333;
+  --foreground: #f4f1f1;
+  --muted: #aea6a6;
+  --accent: #c8102e;
+  --accent-strong: #e0213f;
+  --accent-text: #ff7a8c; /* readable red for text on dark */
+  --ok: #4ade80;
+  --danger: #f87171;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-text: var(--accent-text);
+  --color-ok: var(--ok);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-vazir), Tahoma, sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 100% -10%, rgba(200, 16, 46, 0.20), transparent 60%),
+    radial-gradient(800px 500px at -10% 110%, rgba(120, 10, 25, 0.22), transparent 60%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+input,
+button {
+  font: inherit;
+}
+
+/* Persian-style numerals for display text */
+.fa-num {
+  font-feature-settings: "ss01";
+}
+
+/* Grid and flex children may shrink below their content (a wide table scrolls inside its own box
+   instead of widening the whole page on phones). */
+.grid > * {
+  min-width: 0;
+}
